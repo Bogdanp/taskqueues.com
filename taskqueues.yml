@@ -237,6 +237,28 @@ libraries:
     setup:
       - pip install celery
 
+  - name: DBOS
+    homepage: https://www.dbos.dev/dbos-transact
+    summary: |
+      DBOS Transact is an open source library for durable queues and
+      workflows backed by PostgreSQL. Tasks run inside your own
+      application processes, with no separate broker or orchestration
+      server. Multi-step tasks checkpoint each step, so after a crash
+      they resume from the last completed step. Queues support
+      concurrency limits, rate limits, priorities, delays and
+      deduplication.
+    languages:
+      - Go
+      - Java
+      - Node.js
+      - Python
+      - Rust
+    brokers:
+      - PostgreSQL
+    setup:
+      - "pip install dbos  # Python"
+      - "npm install @dbos-inc/dbos-sdk@latest  # Node.js"
+
   - name: Delayed::Job
     homepage: https://github.com/collectiveidea/delayed_job
     summary: |
